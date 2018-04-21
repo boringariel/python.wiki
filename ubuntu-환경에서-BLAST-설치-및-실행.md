@@ -1,3 +1,5 @@
+### BLAST 설치
+
 PGL\blastp_seabone_clustermap 의 기능을 이용하기 위해서는 BLAST를 수행할 수 있어야 한다.<br>
 그래서, BLAST를 이용하기 위한 ubuntu 환경에서의 설정을 알아보자.
 
@@ -27,3 +29,23 @@ BLAST query...
 </pre></code>
 
 위와 같은 결과가 나타난다면 정상적으로 설치된 것이다.
+
+---
+### BLAST 실행
+
+blastp 실행을 위한 코드
+
+- FASTA 파일을 이용해 BLAST DB를 만든다.<br>
+(여기서는 Araport11_genes.201606.pep.repr.fasta 파일을 이용)
+
+<pre><code>
+$ makeblastdb Araport11_genes.201606.pep.repr.fasta -dtype prot
+$ cd analysis/
+$ mkdir duplication
+$ cd duplication/
+$ cp ~/db/Araport11_genes.201606.pep.repr.fasta .
+$ blastp ~query Araport11_genes.201606.pep.repr.fasta -db ~/db/Araport11_genes.201606.pep.repr.fasta -outfmt 7 -evalue 1e-10 -out selfblast.out -num_threads 4
+</pre></code>
+
+- 시간이 오래 걸리며, 중간에 다른 입력을 할 수 없으니 주의<br>
+중간에 종료하고 싶을 경우, Ctrl+C로 종료할 수 있다.
