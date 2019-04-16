@@ -1,5 +1,5 @@
 ### pyreadr 패키지를 이용
-`pip install pyreadr`을 이용해 설치 후<p>
+`#pip install pyreadr`을 이용해 설치 후<p>
 
 ```{.python}
 import pyreadr
