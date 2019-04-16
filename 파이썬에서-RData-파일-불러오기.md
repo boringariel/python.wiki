@@ -5,4 +5,4 @@
 import pyreadr
 data = pyreadr.read_r("data.RData")["data"]
 ```
-형식으로 불러올 수 있음
+소스코드로 dataframe 형식으로 불러올 수 있음
