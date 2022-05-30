@@ -1,1 +1,0 @@
-https://www.linkedin.com/pulse/interfacing-r-from-python-3-jupyter-notebook-jared-stufft
