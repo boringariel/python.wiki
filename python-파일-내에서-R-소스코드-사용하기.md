@@ -1,5 +1,5 @@
 ```.{python}
-#require: rpy2, tzlocal
+# conda install require: rpy2, tzlocal
 %load_ext rpy2.ipython
 ```
 <br><br>
